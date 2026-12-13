@@ -7,7 +7,7 @@
 #include "GlobalNamespace/NoteData.hpp"
 #include "GlobalNamespace/NoteCutInfo.hpp"
 
-DECLARE_CLASS_CODEGEN(IForgor, UIGroup, UnityEngine::MonoBehaviour,
+DECLARE_CLASS_CODEGEN(IForgor, UIGroup, UnityEngine::MonoBehaviour) {
     DECLARE_INSTANCE_FIELD(HMUI::ImageView*, bloqImage);
     DECLARE_INSTANCE_FIELD(HMUI::ImageView*, directionImage);
     DECLARE_INSTANCE_FIELD(HMUI::ImageView*, cutAngleImage);
@@ -27,4 +27,4 @@ DECLARE_CLASS_CODEGEN(IForgor, UIGroup, UnityEngine::MonoBehaviour,
 public:
     void SetNoteCutInfo(std::optional<GlobalNamespace::NoteCutInfo> noteCutInfo);
     std::optional<GlobalNamespace::NoteCutInfo> noteCutInfo;
-)
+};

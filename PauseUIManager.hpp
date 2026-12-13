@@ -7,7 +7,7 @@
 #include "UIGroup.hpp"
 #include "GlobalNamespace/ColorScheme.hpp"
 
-DECLARE_CLASS_CODEGEN(IForgor, PauseUIManager, UnityEngine::MonoBehaviour,
+DECLARE_CLASS_CODEGEN(IForgor, PauseUIManager, UnityEngine::MonoBehaviour) {
     DECLARE_INSTANCE_FIELD(UnityEngine::Transform*, _pauseCanvasTransform);
     DECLARE_INSTANCE_FIELD(GlobalNamespace::ColorScheme*, _colorScheme);
 
@@ -31,6 +31,6 @@ DECLARE_CLASS_CODEGEN(IForgor, PauseUIManager, UnityEngine::MonoBehaviour,
     DECLARE_INSTANCE_METHOD(void, OnEnable);
     DECLARE_INSTANCE_METHOD(void, CreateUIElements);
     DECLARE_INSTANCE_METHOD(void, OnPause);
-)
+};
 
 inline IForgor::PauseUIManager* pauseUIInstance;
